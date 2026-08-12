@@ -1,0 +1,19 @@
+.card {
+border: 1px solid #cccccc;
+border-radius: 8px;
+padding: 16px 24px;
+min-width: 140px;
+text-align: center;
+}
+
+.nombre {
+color: #1F4E79;
+font-size: 16px;
+margin: 0 0 6px 0;
+}
+
+.precio {
+color: #7B1C2E;
+font-weight: bold;
+margin: 0;
+}
